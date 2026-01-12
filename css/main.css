@@ -115,7 +115,7 @@ body {
     font-family: merri-3d;
     text-transform: none;
     letter-spacing: normal;
-    front-size: calc(var(--index) * .8);
+    font-size: calc(var(--index) * 2.5);
     margin-top: calc(var(--index) * 1);
     line-height: 3;
 }
